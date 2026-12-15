@@ -1,4 +1,4 @@
-# Mujdn Frontend
+# Basma Frontend
 
 Angular frontend for MJD Attendance. The application uses standalone Angular components, PrimeNG/Angular Material, Tailwind/SCSS, ngx-translate, RxJS, and handwritten HTTP services.
 
